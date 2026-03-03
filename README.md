@@ -29,14 +29,22 @@ A aplicação utiliza o padrão de camadas para separação de responsabilidades
 
 1. Configurar o Ambiente
 
+Crie um ambiente virtual:
+```
+Bash
+
+python -m venv venv
+```
+
 Ative o ambiente virtual e instale as dependências necessárias:
 
 **No Windows:**
+
 ```
 Bash
 
 venv\Scripts\activate 
-pip install flask flask-sqlalchemy pytest
+pip install -r requirements.txt
 ```
 
 **No Linux:**
@@ -45,7 +53,7 @@ pip install flask flask-sqlalchemy pytest
 Bash
 
 source venv/bin/activate
-pip install flask flask-sqlalchemy pytest
+pip install -r requirements.txt
 ```
 
 2. Rodar a Aplicação
