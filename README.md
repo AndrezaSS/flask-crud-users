@@ -61,7 +61,7 @@ pip install -r requirements.txt
 ```
 Bash
 
-python run.pys
+python run.py
 ```
 
 Acesse em: http://127.0.0.1:5000
